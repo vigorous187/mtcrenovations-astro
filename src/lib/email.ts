@@ -169,7 +169,7 @@ export async function sendLeadConfirmationEmail(
 
   const html = `
     <p>Hi ${firstName},</p>
-    <p>Thank you for reaching out to MTC Renovations. We received your quote request and will get back to you within 24 hours.</p>
+    <p>Thank you for reaching out to MTC Renovations. We received your quote request and will get back to you within 24 hours or on the next business day.</p>
     ${estimateBlock}
     <p>If you'd like to reach us sooner, call <a href="tel:${site.phone.replace(/\D/g, "")}">${site.phone}</a>.</p>
     <p>Best wishes,<br>MTC Renovations</p>
